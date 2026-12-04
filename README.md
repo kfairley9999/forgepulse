@@ -188,6 +188,10 @@ Default seed policy: require tests above 150 changed lines, protect `infra/`, `a
 - Desktop: [docs/media/playground-1440.png](docs/media/playground-1440.png)
 - Phone: [docs/media/playground-390.png](docs/media/playground-390.png)
 
+## Tech stack
+
+Python 3.10+, FastAPI, Uvicorn, GitHub webhooks. Playground on Cloudflare Workers (TypeScript). Tests: pytest, ruff, mypy.
+
 ## License
 
 MIT. Copyright (c) 2026 Kevin Fairley.
